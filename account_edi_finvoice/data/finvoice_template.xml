@@ -180,8 +180,8 @@
                 <SellerReferenceIdentifier t-esc="record.payment_reference" />
                 <OrderIdentifier t-esc="record.name" />
                 <SalesPersonName t-esc="record.invoice_user_id.name" />
-                <AgreementIdentifier t-esc="agreement_identifier" />
-                <BuyerReferenceIdentifier t-esc="record.ref or ''" />
+                <AgreementIdentifier t-esc="(agreement_identifier or '')[0:70]" />
+                <BuyerReferenceIdentifier t-esc="(record.ref or '')[0:70]" />
                 <ProjectReferenceIdentifier t-esc="''" />
                 <InvoiceTotalVatExcludedAmount
                     t-att-AmountCurrencyIdentifier="record.currency_id.name"
@@ -219,12 +219,17 @@
                 <!-- TODO: Get the supplier identifier if one exists -->
                 <BuyerArticleIdentifier t-esc="line.product_id.default_code" />
                 <EanCode t-esc="line.product_id.barcode" />
+                <!-- The schema limits QuantityUnitCode to 14 characters -->
+                <t
+                    t-set="unit_code"
+                    t-value="line.product_uom_id.name and line.product_uom_id.name[:14]"
+                />
                 <DeliveredQuantity
-                    t-att-QuantityUnitCode="line.product_uom_id.name"
+                    t-att-QuantityUnitCode="unit_code"
                     t-esc="format_monetary(reverse_sign * line.quantity)"
                 />
                 <InvoicedQuantity
-                    t-att-QuantityUnitCode="line.product_uom_id.name"
+                    t-att-QuantityUnitCode="unit_code"
                     t-esc="format_monetary(reverse_sign * line.quantity)"
                 />
                 <UnitPriceAmount
