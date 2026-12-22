@@ -65,6 +65,11 @@ msgid "APIX Invoice"
 msgstr ""
 
 #. module: connector_apix
+#: model:ir.ui.menu,name:connector_apix.menu_apix_einvoicing_backend
+msgid "APIX backends"
+msgstr ""
+
+#. module: connector_apix
 #: model_terms:ir.ui.view,arch_db:connector_apix.view_apix_backend_form
 msgid "APIX configuration"
 msgstr ""
@@ -1728,10 +1733,4 @@ msgstr ""
 #: model:ir.model.fields,field_description:connector_apix.field_account_move__date_einvoice_sent
 #: model:ir.model.fields,field_description:connector_apix.field_apix_account_invoice__date_einvoice_sent
 msgid "eInvoice sent"
-msgstr ""
-
-#. module: connector_apix
-#. odoo-python
-#: code:addons/connector_apix/models/apix_backend.py:0
-msgid "id"
 msgstr ""
