@@ -68,6 +68,11 @@ msgid "APIX Invoice"
 msgstr "APIX Lasku"
 
 #. module: connector_apix
+#: model:ir.ui.menu,name:connector_apix.menu_apix_einvoicing_backend
+msgid "APIX backends"
+msgstr ""
+
+#. module: connector_apix
 #: model_terms:ir.ui.view,arch_db:connector_apix.view_apix_backend_form
 msgid "APIX configuration"
 msgstr "APIX-asetukset"
@@ -462,8 +467,7 @@ msgstr ""
 #. module: connector_apix
 #: model:ir.model.fields,help:connector_apix.field_apix_account_invoice__invoice_cash_rounding_id
 msgid ""
-"Defines the smallest coinage of the currency that can be used to pay by "
-"cash."
+"Defines the smallest coinage of the currency that can be used to pay by cash."
 msgstr ""
 
 #. module: connector_apix
@@ -1147,8 +1151,7 @@ msgstr "Määritä laskulle pankkitili."
 #. module: connector_apix
 #. odoo-python
 #: code:addons/connector_apix/models/account_move/common.py:0
-msgid ""
-"Please set VAT number for the customer '%s' before sending an eInvoice."
+msgid "Please set VAT number for the customer '%s' before sending an eInvoice."
 msgstr "Määritä asiakkaalle '%s' ALV-numero ennen laskun lähetystä."
 
 #. module: connector_apix
@@ -1157,7 +1160,8 @@ msgstr "Määritä asiakkaalle '%s' ALV-numero ennen laskun lähetystä."
 msgid ""
 "Please set eInvoice operator for the customer '%s' before sending an "
 "eInvoice."
-msgstr "Määritä asiakkaalle '%s' verkkolaskuoperaattori ennen laskun lähetystä."
+msgstr ""
+"Määritä asiakkaalle '%s' verkkolaskuoperaattori ennen laskun lähetystä."
 
 #. module: connector_apix
 #. odoo-python
@@ -1693,7 +1697,8 @@ msgstr ""
 #: model:ir.model.fields,help:connector_apix.field_apix_account_invoice__quick_edit_total_amount
 msgid ""
 "Use this field to encode the total amount of the invoice.\n"
-"Odoo will automatically create one invoice line with default values to match it."
+"Odoo will automatically create one invoice line with default values to match "
+"it."
 msgstr ""
 
 #. module: connector_apix
@@ -1738,9 +1743,3 @@ msgstr "Voit lähettää verkkolaskun vasta sen jälkeen, kun lasku on hyväksyt
 #: model:ir.model.fields,field_description:connector_apix.field_apix_account_invoice__date_einvoice_sent
 msgid "eInvoice sent"
 msgstr "Verkkolasku lähetetty"
-
-#. module: connector_apix
-#. odoo-python
-#: code:addons/connector_apix/models/apix_backend.py:0
-msgid "id"
-msgstr ""
